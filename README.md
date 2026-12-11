@@ -1,53 +1,47 @@
-# PHP ENV Library
+# PHP ENV
 
-This library is aimed to get data like environment variable from text file
+This library is designed to retrieve environment-like variables from a text file.
 
 ## License
 
-This package is Open Source According to [MIT license](LICENSE.md)
+This package is open-source software licensed under the [MIT License](LICENSE.md).
 
-## Table Of Contents
+## Table of Contents
 
-* [Installation](#installation)
-* [Using](#using)
+- [PHP ENV](#php-env)
+  - [Installation](#installation)
+  - [Usage](#usage)
+  - [Supported PHP Versions](#supported-php-versions)
 
 ## Installation
 
-```php
-
+```bash
 composer require jijihohococo/php-env
-
 ```
 
-## Using
+## Usage
 
-Your text file format should like that
+Your text file should follow this format:
 
 ```txt
-
 APP_NAME=test
 DB_NAME=mysql
-
 ```
 
-<b>You must not use space in your text file.</b>
+**Do not use spaces in your text file.**
 
-Firstly, you must declare your text file path
+First, specify the path to your text file:
 
 ```php
-
 use JiJiHoHoCoCo\PHPENV\ENV;
 
 ENV::set('file_path');
-
 ```
 
-And then you can get your data
+Then, retrieve your data:
 
 ```php
-
 gete('APP_NAME');
-
 ```
 
 ## Supported PHP Versions
